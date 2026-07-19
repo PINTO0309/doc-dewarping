@@ -2,6 +2,10 @@
 
 Document image dewarping using text lines and line segments, implemented with classical computer-vision and numerical-optimization methods only. No machine learning model or model weights are required.
 
+|Input|Debug|Output|
+|:-:|:-:|:-:|
+|<img width="3024" height="4032" alt="for_dewarping" src="https://github.com/user-attachments/assets/be2d27e9-cc0e-477b-bb8b-9e92e823d8f7" />|<img width="1650" height="2200" alt="for_dewarping_dewarped_debug" src="https://github.com/user-attachments/assets/5023e70c-8542-45b2-a079-fc243393ec9b" />|<img width="1596" height="2200" alt="for_dewarping_dewarped" src="https://github.com/user-attachments/assets/8436e695-f0c6-4656-8fee-b2af0dc115ca" />|
+
 ## Features
 
 - Generalized cylindrical surface (GCS) model for curved pages
